@@ -1,16 +1,78 @@
-## Hi there 👋
+# Hi, I'm Dharmeshkumar Ajudiya 👋
 
-<!--
-**dharmeshajudiya/dharmeshajudiya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Software Engineer · Java & Spring Boot backend specialist · Freelance**
 
-Here are some ideas to get you started:
+I design, build and scale production-grade backend systems. I have 10+ years of experience across fintech, invoicing and hospitality. I've led teams as a Scrum Master and technical mentor, and I own projects end to end: requirements, architecture, deployment and production support. Lately I've been building AI-driven systems with RAG pipelines and MCP servers.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Vadodara, India · Open to freelance and remote work
+
+---
+
+## 🛠 Tech Stack
+
+**Backend**
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring AI](https://img.shields.io/badge/Spring_AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-0A66C2?style=for-the-badge&logo=apachekafka&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+**Data & Messaging**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+
+**Cloud & DevOps**
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+**AI**
+![RAG](https://img.shields.io/badge/RAG_Pipelines-412991?style=for-the-badge&logo=openai&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP_Servers-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+
+**Testing**
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge)
+
+---
+
+## 💼 Services
+
+- **Backend development:** Java/Spring Boot systems built from scratch, from database design through to production
+- **API design:** RESTful APIs and microservices that are clean, documented and built to scale
+- **Cloud migration and DevOps:** moving on-premises systems to AWS, plus Docker and CI/CD pipelines
+- **AI integration:** RAG pipelines, Spring AI and MCP servers that connect LLMs to your data and tools
+- **Legacy modernization:** stabilizing and upgrading aging codebases without stopping delivery
+- **Technical leadership:** architecture reviews, code audits, team mentoring and Agile/Scrum setup
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it is |
+|---|---|
+| **AI RAG and MCP integration** | Retrieval-augmented generation pipeline with MCP server integration for a real-world application |
+| **Greenfield backend platform** | Freelance client system I built solo, covering database design, API architecture, deployment and handover |
+| **AWS cloud migration** | Moved on-premises infrastructure to AWS, improving scalability and deployment reliability |
+| **Hospitality booking platform** | Hospitality and travel booking systems, which I delivered onsite from requirements to deployment |
+| **Blockchain identity PoC** | Private blockchain on R3 Corda for distributed identity and records management |
+| **Legacy system modernization** | Revenue management codebase that I stabilized and migrated to modern practices |
+
+---
+
+## 🏢 Client Domains
+
+| 💳 Fintech | 🧾 Invoicing | 🏨 Hospitality |
+|---|---|---|
+| Secure transactional backends, distributed ledger R&D | Billing and invoicing systems, API-first integrations | Booking engines, travel reservations, revenue management |
+
+---
+
+## 📫 Let's Work Together
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dharmeshajudiya)
+[![Email](https://img.shields.io/badge/Email-6001D2?style=for-the-badge&logo=yahoo&logoColor=white)](mailto:dharmeshajudiya@yahoo.in)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dharmeshajudiya)
+
+Have a backend to build, a system to scale or an AI feature to ship? Get in touch.
