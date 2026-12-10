@@ -61,12 +61,15 @@ I design, build and scale production-grade backend systems. I have 10+ years of 
 | **[Invoice API (Spring Boot)](https://github.com/dharmeshajudiya/invoice-api-spring-boot)** | Invoice REST API on Spring Boot 4 and Java 25, built step by step with tests. Work in progress |
 | **[Clinic Billing App](https://github.com/dharmeshajudiya/clinic-billing-app)** | Billing and invoicing Android app built for a medical clinic and in daily production use since 2026. Patients, PDF invoices and certificates, WhatsApp sharing. React Native, Expo, TypeScript, Firebase |
 | **[AskMyDocs](https://github.com/dharmeshajudiya/askmydocs)** | RAG document Q&A app: upload documents and ask questions about them. Python FastAPI backend, React frontend |
-| **AI RAG and MCP integration** | Retrieval-augmented generation pipeline with MCP server integration for a real-world application |
-| **Greenfield backend platform** | Freelance client system I built solo, covering database design, API architecture, deployment and handover |
-| **AWS cloud migration** | Moved on-premises infrastructure to AWS, improving scalability and deployment reliability |
-| **Hospitality booking platform** | Hospitality and travel booking systems, which I delivered onsite from requirements to deployment |
-| **Blockchain identity PoC** | Private blockchain on R3 Corda for distributed identity and records management |
-| **Legacy system modernization** | Revenue management codebase that I stabilized and migrated to modern practices |
+
+## 🏆 Career Highlights (client work, private)
+
+- **AI RAG and MCP integration:** retrieval-augmented generation pipeline with MCP server integration for a real-world application
+- **Greenfield backend platform:** freelance client system I built solo, covering database design, API architecture, deployment and handover
+- **AWS cloud migration:** moved on-premises infrastructure to AWS, improving scalability and deployment reliability
+- **Hospitality booking platform:** hospitality and travel booking systems, delivered onsite from requirements to deployment
+- **Blockchain identity PoC:** private blockchain on R3 Corda for distributed identity and records management
+- **Legacy system modernization:** revenue management codebase that I stabilized and migrated to modern practices
 
 ---
 
