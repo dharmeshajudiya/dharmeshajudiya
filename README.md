@@ -60,6 +60,8 @@ I design, build and scale production-grade backend systems. I have 10+ years of 
 |---|---|
 | **[Invoice API (Spring Boot)](https://github.com/dharmeshajudiya/invoice-api-spring-boot)** | Invoice REST API on Spring Boot 4 and Java 25, built step by step with tests. Work in progress |
 | **[Clinic Billing App](https://github.com/dharmeshajudiya/clinic-billing-app)** | Billing and invoicing Android app built for a medical clinic and in daily production use since 2026. Patients, PDF invoices and certificates, WhatsApp sharing. React Native, Expo, TypeScript, Firebase |
+| **[CV Parser AI](https://github.com/dharmeshajudiya/cv-parser-ai)** | Turns PDF, DOCX or TXT resumes into structured JSON with an LLM. LangChain, Pydantic, OpenAI or Ollama, tested in CI |
+| **[Traffix AI](https://github.com/dharmeshajudiya/traffix-ai)** | AI assistant for Indian traffic rules, with answers grounded in the Motor Vehicles Act. FastAPI backend, OpenAI, web app and React Native mobile app |
 | **[AskMyDocs](https://github.com/dharmeshajudiya/askmydocs)** | RAG document Q&A app: upload documents and ask questions about them. Python FastAPI backend, React frontend |
 
 ## 🏆 Career Highlights (client work, private)
