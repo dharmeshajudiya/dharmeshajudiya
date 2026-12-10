@@ -22,6 +22,12 @@ I design, build and scale production-grade backend systems. I have 10+ years of 
 ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
 
+**Mobile**
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
+
 **Cloud & DevOps**
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -52,6 +58,7 @@ I design, build and scale production-grade backend systems. I have 10+ years of 
 
 | Project | What it is |
 |---|---|
+| **[Clinic Billing App](https://github.com/dharmeshajudiya/clinic-billing-app)** | Billing and invoicing Android app built for a medical clinic and in daily production use since 2026. Patients, PDF invoices and certificates, WhatsApp sharing. React Native, Expo, TypeScript, Firebase |
 | **AI RAG and MCP integration** | Retrieval-augmented generation pipeline with MCP server integration for a real-world application |
 | **Greenfield backend platform** | Freelance client system I built solo, covering database design, API architecture, deployment and handover |
 | **AWS cloud migration** | Moved on-premises infrastructure to AWS, improving scalability and deployment reliability |
